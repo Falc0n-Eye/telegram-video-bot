@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+downloads/
+bot.log
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
